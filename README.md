@@ -18,7 +18,7 @@ This repository contains the **six user-supplied master product icons**, the cor
 
 ## Organization identity
 
-- [Provisional organization wordmarks](organization/) (dark/light), [banner](organization/banner.svg), and [favicon](organization/favicon.svg).
+- Organization identity: [icon for light backgrounds](organization/logo.svg), [icon for dark backgrounds](organization/logo-on-dark.svg), [wordmark lockup for light backgrounds](organization/wordmark-on-light.svg), [wordmark lockup for dark backgrounds](organization/wordmark-on-dark.svg), [banner](organization/banner.svg), and [favicon](organization/favicon.svg). The wordmarks pair the organization icon with the canonical K18Labs name.
 - [Brand foundation](BRAND.md), [colors](guidelines/COLORS.md), [typography](guidelines/TYPOGRAPHY.md), [logo usage](guidelines/LOGOS.md), [web integration](guidelines/WEB.md) and [naming](guidelines/NAMING.md).
 - [Machine-readable tokens](tokens/colors.json) and [CSS variables](tokens/tokens.css).
 - [GitHub](templates/github/), [social](templates/social/) and [presentation](templates/presentations/) templates.

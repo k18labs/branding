@@ -25,4 +25,4 @@ Do not combine fixed width and height with `object-fit: fill` or CSS transforms 
 
 ## Organization mark
 
-The new `organization/` typography/favicons are **provisional derived assets**, not a claim of a previously approved K18Labs corporate mark. Review and approve them before formal rollout. The original product symbols are preserved separately.
+The `organization/wordmark-on-light.svg` and `organization/wordmark-on-dark.svg` assets pair the organization icon with the canonical K18Labs name. They use Inter with Arial/Helvetica/sans-serif fallbacks and are **provisional derived assets**, not a claim of a previously approved K18Labs corporate mark. Review and approve them before formal rollout. The icon masters remain `organization/logo.svg` and `organization/logo-on-dark.svg`; original product symbols are preserved separately.
