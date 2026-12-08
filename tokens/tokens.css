@@ -1,0 +1,18 @@
+:root {
+  --k18-bg-dark: #09090B;
+  --k18-surface-dark: #111116;
+  --k18-bg-light: #FAFAFA;
+  --k18-text-dark: #F4F4F5;
+  --k18-text-light: #151518;
+  --k18-text-muted: #A5A5B0;
+  --k18-border-dark: #27272C;
+  --k18-border-light: #DEDEE3;
+  --k18-k18: #FB923C;
+  --k18-relay: #2DD4BF;
+  --k18-seal: #A78BFA;
+  --k18-vnet: #3B82F6;
+  --k18-memguard: #F87171;
+  --k18-atomik: #4ADE80;
+  --k18-font-body: Inter, Arial, sans-serif;
+  --k18-font-mono: "Geist Mono", ui-monospace, monospace;
+}

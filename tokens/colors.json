@@ -1,0 +1,22 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "organization": {
+    "dark": "#09090B",
+    "darkSurface": "#111116",
+    "light": "#FAFAFA",
+    "textOnDark": "#F4F4F5",
+    "textOnLight": "#151518",
+    "secondary": "#A5A5B0",
+    "borderDark": "#27272C",
+    "borderLight": "#DEDEE3"
+  },
+  "products": {
+    "k18": "#FB923C",
+    "k18-arm": "#FB923C",
+    "relay": "#2DD4BF",
+    "seal": "#A78BFA",
+    "vNET": "#3B82F6",
+    "memguard": "#F87171",
+    "atomik": "#4ADE80"
+  }
+}

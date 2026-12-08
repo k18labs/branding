@@ -1,0 +1,25 @@
+{
+  "primary": {
+    "family": "Inter",
+    "fallbacks": [
+      "Arial",
+      "sans-serif"
+    ]
+  },
+  "monospace": {
+    "family": "Geist Mono",
+    "fallbacks": [
+      "ui-monospace",
+      "monospace"
+    ]
+  },
+  "headingWeights": [
+    500,
+    600,
+    700
+  ],
+  "bodyWeights": [
+    400,
+    500
+  ]
+}
