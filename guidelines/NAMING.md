@@ -10,5 +10,6 @@
 | Virtual networking | vNET | Lowercase v and uppercase NET |
 | Memory | memguard | Lowercase |
 | Orchestration | atomik | Lowercase, not atom or orbit |
+| Backend infrastructure | nucleus | Lowercase |
 
 Do not list vFS or dmz as active K18Labs products. Names and implementation status are separate concepts: the existence of an official logo does not imply a released product.

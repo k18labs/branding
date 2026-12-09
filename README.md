@@ -15,6 +15,7 @@ This repository contains the **six user-supplied master product icons**, the cor
 | **vNET** | Software-defined virtual networking | `#3B82F6` | [icon](products/vNET/icon.svg) · [banner](products/vNET/banner.svg) · [wordmark](products/vNET/wordmark.svg) |
 | **memguard** | Native memory protection and diagnostics | `#F87171` | [icon](products/memguard/icon.svg) · [banner](products/memguard/banner.svg) · [wordmark](products/memguard/wordmark.svg) |
 | **atomik** | Distributed workload orchestration | `#4ADE80` | [icon](products/atomik/icon.svg) · [banner](products/atomik/banner.svg) · [wordmark](products/atomik/wordmark.svg) |
+| **nucleus** | Self-hosted backend infrastructure | `#EAB308` | [icon](products/nucleus/icon.svg) · [banner](products/nucleus/banner.svg) · [wordmark](products/nucleus/wordmark.svg) |
 
 ## Organization identity
 

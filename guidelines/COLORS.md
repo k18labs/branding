@@ -21,6 +21,7 @@ The K18Labs organization uses a neutral black/white foundation; products have th
 - **vNET:** `#3B82F6`
 - **memguard:** `#F87171`
 - **atomik:** `#4ADE80`
+- **nucleus:** `#EAB308`
 
 ## Rules
 

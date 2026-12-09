@@ -14,6 +14,7 @@
 - **Connectivity:** relay, vNET
 - **Security:** seal, memguard
 - **Compute:** atomik
+- **Backend infrastructure:** nucleus
 
 ## Source of truth
 

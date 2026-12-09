@@ -7,7 +7,7 @@ import sys
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-PRODUCTS = ("k18", "k18-arm", "relay", "seal", "vNET", "memguard", "atomik")
+PRODUCTS = ("k18", "k18-arm", "relay", "seal", "vNET", "memguard", "atomik", "nucleus")
 SVG_NS = "{http://www.w3.org/2000/svg}"
 errors = []
 for item in sorted(ROOT.rglob("*.svg")):
